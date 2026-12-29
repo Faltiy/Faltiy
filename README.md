@@ -6,7 +6,7 @@ A 4-bit CPU for Tiny Tapeout, originally by noahgaertner. I worked on testbench 
 
 **[CalculusThreeLibrary](https://github.com/Faltiy/CalculusThreeLibrary)** (Python)
 
-A Calculus III toolkit for gradients, curl, line and surface integrals, and checking Green's, Stokes' and the divergence theorems. Built with help from OpenAI Codex and Claude Code.
+A Calculus III toolkit for gradients, curl, line and surface integrals, and checking Green's, Stokes' and the divergence theorems.
 
 **Tools:** Python, JavaScript, Git
 
